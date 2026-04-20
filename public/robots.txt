@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://aivisionmonitor.com/
+
+# Sitemaps
+Sitemap: https://aivisionmonitor.com/sitemap.xml

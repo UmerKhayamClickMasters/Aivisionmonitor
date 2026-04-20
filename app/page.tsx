@@ -489,13 +489,13 @@ export default function AivisionmonitorPage() {
           >
             {(
               [
-                ['#industries', 'Industries'],
-                ['#platform', 'Platform'],
-                ['#resources', 'Resources'],
-                ['#blogs', 'Blogs'],
-                ['#metrics', 'Results'],
-                ['#capabilities', 'Product'],
-                ['#contact-form', 'Contact'],
+                ['/industries', 'Industries'],
+                ['/platform', 'Platform'],
+                ['/resources', 'Resources'],
+                ['/blogs', 'Blogs'],
+                ['/results', 'Results'],
+                ['/product', 'Product'],
+                ['/contact', 'Contact'],
               ] as const
             ).map(([href, label]) => (
               <a
@@ -516,13 +516,13 @@ export default function AivisionmonitorPage() {
               <div className="absolute right-0 top-full z-[110] mt-2 w-56 origin-top-right rounded-2xl border border-white/10 bg-slate-950/95 p-2 shadow-2xl shadow-black/40 ring-1 ring-white/10 backdrop-blur-xl">
                 {(
                   [
-                    ['#industries', 'Industries'],
-                    ['#platform', 'Platform'],
-                    ['#resources', 'Resources'],
-                    ['#blogs', 'Blogs'],
-                    ['#metrics', 'Results'],
-                    ['#capabilities', 'Product'],
-                    ['#contact-form', 'Contact'],
+                    ['/industries', 'Industries'],
+                    ['/platform', 'Platform'],
+                    ['/resources', 'Resources'],
+                    ['/blogs', 'Blogs'],
+                    ['/results', 'Results'],
+                    ['/product', 'Product'],
+                    ['/contact', 'Contact'],
                   ] as const
                 ).map(([href, label]) => (
                   <a

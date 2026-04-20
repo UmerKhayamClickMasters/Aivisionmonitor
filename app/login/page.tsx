@@ -36,7 +36,7 @@ export default function LoginPage() {
       localStorage.setItem('isAuthenticated', 'true');
       localStorage.setItem('userEmail', user.email);
       localStorage.setItem('userName', user.name);
-      router.push('/dashboard');
+      router.push('/');
     } else {
       setError('Invalid credentials. Only authorized users can access.');
     }
