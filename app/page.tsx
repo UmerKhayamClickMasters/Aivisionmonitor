@@ -255,7 +255,7 @@ const LIVE_STREAM_SPECS = [
 ] as const;
 
 const COMPANY_CONTACT = {
-  email: 'contact@AI Vision Monitor',
+  email: 'sales@aivisionmonitor',
   hq: 'Remote-first · field teams US & EU',
   hours: 'Sales & solutions: Mon–Fri, 8am–6pm local',
 } as const;
@@ -492,6 +492,7 @@ export default function AivisionmonitorPage() {
                 ['#industries', 'Industries'],
                 ['#platform', 'Platform'],
                 ['#resources', 'Resources'],
+                ['#blogs', 'Blogs'],
                 ['#metrics', 'Results'],
                 ['#capabilities', 'Product'],
                 ['#contact-form', 'Contact'],
@@ -518,6 +519,7 @@ export default function AivisionmonitorPage() {
                     ['#industries', 'Industries'],
                     ['#platform', 'Platform'],
                     ['#resources', 'Resources'],
+                    ['#blogs', 'Blogs'],
                     ['#metrics', 'Results'],
                     ['#capabilities', 'Product'],
                     ['#contact-form', 'Contact'],
@@ -534,7 +536,7 @@ export default function AivisionmonitorPage() {
               </div>
             </details>
             <a
-              href="#contact-form"
+              href="/login"
               className="hidden rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm font-medium text-slate-200 transition-colors hover:border-cyan-500/40 hover:bg-white/10 sm:inline-flex"
             >
               Sign in
@@ -896,6 +898,29 @@ export default function AivisionmonitorPage() {
               </div>
             </div>
 
+            <div id="blogs" className="mb-10 scroll-mt-24 rounded-3xl border border-white/10 bg-slate-950/40 p-6 ring-1 ring-white/5 sm:p-8">
+              <div className="mb-5">
+                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-cyan-400/90">Blogs</p>
+                <h3 className="mt-2 text-xl font-semibold text-white sm:text-2xl">Latest from AI Vision Monitor</h3>
+              </div>
+              <div className="grid gap-4 md:grid-cols-3">
+                {[
+                  'How AI vision improves workforce productivity safely',
+                  'Cold storage monitoring best practices with edge AI',
+                  'Chemical facility incident prevention playbook',
+                ].map(title => (
+                  <a
+                    key={title}
+                    href="#contact-form"
+                    className="rounded-2xl border border-white/10 bg-slate-900/50 p-5 text-sm text-slate-300 transition hover:border-cyan-500/30 hover:text-white"
+                  >
+                    <p className="font-medium">{title}</p>
+                    <p className="mt-2 text-xs text-slate-500">Read article</p>
+                  </a>
+                ))}
+              </div>
+            </div>
+
             <div className="overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-r from-slate-900/80 via-slate-900/40 to-slate-900/80 p-6 ring-1 ring-cyan-500/10 sm:p-8">
               <div className="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
                 <div className="flex items-start gap-4">
@@ -1119,6 +1144,7 @@ export default function AivisionmonitorPage() {
                 AI-powered workplace safety built for the modern industrial enterprise. Trusted by 1,000+ facilities
                 across 40 countries.
               </p>
+              <p className="mt-2 text-[12px] text-[#64748b]">Developed by Clickmasters.</p>
             </div>
 
             <nav aria-label="Product links">
